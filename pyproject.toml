@@ -67,7 +67,7 @@ test = [
 docs = [
     # needed because m2r uses deprecated APIs
     # m2r is depended on by sphinxcontrib-openapi
-    "docutils<0.20",
+    "docutils<0.23",
     "ipykernel",
     "jinja2",
     "jupyter_client",
